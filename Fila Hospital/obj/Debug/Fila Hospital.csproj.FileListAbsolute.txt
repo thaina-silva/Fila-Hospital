@@ -1,0 +1,7 @@
+C:\Users\lab3122\source\repos\Fila Hospital\Fila Hospital\bin\Debug\Fila Hospital.exe.config
+C:\Users\lab3122\source\repos\Fila Hospital\Fila Hospital\bin\Debug\Fila Hospital.exe
+C:\Users\lab3122\source\repos\Fila Hospital\Fila Hospital\bin\Debug\Fila Hospital.pdb
+C:\Users\lab3122\source\repos\Fila Hospital\Fila Hospital\obj\Debug\Fila Hospital.csproj.AssemblyReference.cache
+C:\Users\lab3122\source\repos\Fila Hospital\Fila Hospital\obj\Debug\Fila Hospital.csproj.CoreCompileInputs.cache
+C:\Users\lab3122\source\repos\Fila Hospital\Fila Hospital\obj\Debug\Fila Hospital.exe
+C:\Users\lab3122\source\repos\Fila Hospital\Fila Hospital\obj\Debug\Fila Hospital.pdb
